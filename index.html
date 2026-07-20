@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ICTC Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="intro">
+
+    <div class="intro-overlay"></div>
+    <div class="energy-ring ring1"></div>
+<div class="energy-ring ring2"></div>
+<div class="energy-ring ring3"></div>
+
+    <div class="intro-content">
+
+        <h3 class="welcome">
+            WELCOME TO
+        </h3>
+
+        <h1 class="intro-title">
+            I.C.T.C
+        </h1>
+
+        <h2 class="intro-subtitle">
+            TECHNOLOGY ACADEMY
+        </h2>
+
+        <p class="intro-text">
+            Learn Programming • Build Your Future • Join The Digital World
+        </p>
+
+        <div class="loading-line">
+            <span></span>
+        </div>
+
+        <button class="enter-btn">
+            ENTER THE FUTURE
+        </button>
+
+    </div>
+
+</div>
+
+    <canvas id="matrix"></canvas>
+
+    <div id="particles-js"></div>
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+
+                ICTC Academy
+
+            </div>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#courses">Courses</a></li>
+
+                <li><a href="#stats">Achievements</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+                </button>
+                </li>
+                
+
+            </ul>
+            <div class="social-nav">
+
+    <a href="https://www.facebook.com/share/19JMs346Us/" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.instagram.com/ictcacadmy?igsh=enNydXBmYjNsazEz" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+</div>
+
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                CODE YOUR FUTURE
+
+            </h1>
+
+            <h2>
+
+                WITH ICTC ACADEMY
+
+            </h2>
+
+            <div class="typing-wrapper">
+
+                <span id="typing"></span>
+
+            </div>
+
+            <p>
+
+                Learn Programming, Web Development,
+                Front-End and Back-End Development, and more with our expert instructors.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#courses" class="btn primary">
+
+                    Start Learning
+
+                </a>
+
+                <a href="#contact" class="btn secondary">
+
+                    Contact Us
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="logo-ring"></div>
+            <div class="logo-ring ring2"></div>
+            <div class="logo-ring ring3"></div>
+
+            <img src="logo.jpeg" alt="ICTC Logo" class="logo-img">
+
+        </div>
+
+    </section>
+
+
+    <section class="stats" id="stats">
+
+        <div class="stat">
+
+            <h2 class="counter" data-target="15000">
+
+                0
+
+            </h2>
+
+            <p>Students</p>
+
+        </div>
+
+        <div class="stat">
+
+            <h2 class="counter" data-target="2500">
+
+                0
+
+            </h2>
+
+            <p>Courses</p>
+
+        </div>
+
+        <div class="stat">
+
+            <h2 class="counter" data-target="2007">
+
+                0
+
+            </h2>
+
+            <p>Since</p>
+
+        </div>
+
+    </section>
+
+
+    <section class="courses" id="courses">
+
+        <h2 class="section-title">
+
+            OUR COURSES
+
+        </h2>
+
+        <div class="course-grid">
+
+            <div class="card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Front-End Development</h3>
+
+                <p>
+
+                    HTML, CSS, JavaScript,
+                    React.js
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-server"></i>
+
+                <h3>Back-End Development</h3>
+
+                <p>
+
+                    PHP, Laravel, MySQL , python 
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <section class="contact" id="contact">
+
+        <h2>
+
+            JOIN ICTC TODAY
+
+        </h2>
+
+        <p>
+
+            Your Future Is Our Mission
+
+        </p>
+
+        <div class="contact-info">
+
+            <div>
+
+                <i class="fa-solid fa-phone"></i>
+
+                0100 045 5644
+
+
+            </div>
+          
+
+
+
+        </div>
+
+        <a href="#" class="btn primary">
+
+            Enroll Now
+
+        </a>
+
+    </section>
+
+    <footer>
+
+        <p>
+
+            @ICTC Academy 
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
